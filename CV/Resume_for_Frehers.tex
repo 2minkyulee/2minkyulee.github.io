@@ -1,0 +1,199 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Important note:
+% This template requires the resume.cls file to be in the same directory as the
+% .tex file. The resume.cls file provides the resume style used for structuring the
+% document.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{resume}
+
+\usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{fontawesome}
+\usepackage{hyperref}
+\usepackage{amssymb}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+}
+\newcommand\sbullet[1][.5]{\mathbin{\vcenter{\hbox{\scalebox{#1}{$\bullet$}}}}}
+
+\name{MinKyu Lee}
+\address{\faPhone~(+82) 10-9488-7410 \\
+\faEnvelope\ \href{mailto:2minkyulee@gmail.com}{2minkyulee@gmail.com} \\
+\faGithub\ \href{https://2minkyulee.github.io}{2minkyulee.github.io}}
+\address{\faLinkedin\ \href{https://www.linkedin.com/in/minkyu-lee-733b1227b/}{LinkedIn} \\ \faGoogle\ \href{https://scholar.google.com/citations?user=t20G_eAAAAAJ&hl=ko&oi=sra}{Google Scholar}}
+
+\begin{document}
+
+\begin{rSection}{Education \& Languages}
+{\bf Ph.D.} {\normalfont in Artificial Intelligence \hfill {2023 - Present}}
+\\
+{\small $\circ$ Sungkyunkwan University (SKKU), GPA: 4.22/4.50}
+\\
+{\small $\circ$ Advisor: Prof. Jae-Pil Heo}
+
+{\bf M.S.} {\normalfont in Artificial Intelligence \hfill {2021 - 2023}}
+\\
+{\small $\circ$ Sungkyunkwan University (SKKU), GPA: 4.42/4.50}
+\\
+{\small $\circ$ Advisor: Prof. Jae-Pil Heo}
+
+{\bf B.S.} {\normalfont in Mathematics $|$ Computer Science (Double Major) \hfill {2017 - 2021}}
+\\
+{\small $\circ$ Sungkyunkwan University (SKKU)}
+\\
+{\small $\circ$ GPA: Mathematics 3.80/4.50 $|$ Computer Science 4.05/4.50 $|$ Total 3.89/4.50}
+
+{\bf Language Proficiency}
+\\
+{\small $\circ$ OPIc: Advanced Low (AL) \hfill 2022 $|$ 2024}
+\\
+{\small $\circ$ TOEIC: 955 \hfill 2020}
+
+\end{rSection}
+
+\begin{rSection}{Publications}
+\begin{itemize}[label=$\blacktriangleright$, leftmargin=0pt, itemindent=0pt, labelsep=0.5em, listparindent=0pt, topsep=2pt]
+\small
+
+\item Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization \\
+International Conference on Learning Representations (ICLR), 2026 \\
+\underline{\textbf{MinKyu Lee}}, Sangeek Hyun, Woojin Jun, Hyunjun Kim, Jiwoo Chung, Jae-Pil Heo$^\dagger$ \\
+\href{https://openreview.net/forum?id=SbLj5hJXh6}{OpenReview} / \href{https://arxiv.org/abs/2504.06629}{arXiv} / \href{https://github.com/2minkyulee/i-LN}{Code}
+
+\item Auto-Encoded Supervision for Perceptual Image Super-Resolution \\
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025 \\
+\underline{\textbf{MinKyu Lee}}, Sangeek Hyun, Woojin Jun, Jae-Pil Heo$^\dagger$ \\
+\href{https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Auto-Encoded_Supervision_for_Perceptual_Image_Super-Resolution_CVPR_2025_paper.html}{Paper} / \href{https://arxiv.org/abs/2412.00124}{arXiv} / \href{https://cvpr.thecvf.com/virtual/2025/poster/32435}{Poster} / \href{https://github.com/2minkyulee/AESOP-SR}{Code}
+
+\item Noise-free Optimization in Early Training Steps for Image Super-Resolution \\
+AAAI Conference on Artificial Intelligence (AAAI), 2024 \\
+\underline{\textbf{MinKyu Lee}}, Jae-Pil Heo$^\dagger$ \\
+\href{https://doi.org/10.1609/aaai.v38i4.28073}{Paper} / \href{https://arxiv.org/abs/2312.17526}{arXiv} / \href{https://github.com/2minkyulee/ECO}{Code}
+
+\item WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields \\
+Neural Information Processing Systems (NeurIPS), 2026 \\
+Taeho Kim, Hyunjun Kim, \underline{\textbf{MinKyu Lee}}, SuBeen Lee, Inkyu An$^\dagger$, Jae-Pil Heo$^\dagger$ \\
+\href{https://openreview.net/forum?id=FKZtlVQcFo}{OpenReview}
+
+\item Scalable GANs with Transformers \\
+International Conference on Machine Learning (ICML), 2026 \\
+Sangeek Hyun, \underline{\textbf{MinKyu Lee}}, Jae-Pil Heo$^\dagger$ \\
+\href{https://hse1032.github.io/GAT}{Project Page} / \href{https://github.com/hse1032/GAT}{Code} / \href{https://arxiv.org/abs/2509.24935}{arXiv}
+
+\item SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models \\
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026 {\color{red}\textbf{(Oral \& Best Paper Finalist, Top 0.1\%)}} \\
+Jiwoo Chung, Sangeek Hyun, \underline{\textbf{MinKyu Lee}}, Byeongju Han, Geonho Cha, Dongyoon Wee, Youngjun Hong$^\dagger$, Jae-Pil Heo$^\dagger$ \\
+\href{https://openaccess.thecvf.com/content/CVPR2026/papers/Chung_SeaCache_Spectral-Evolution-Aware_Cache_for_Accelerating_Diffusion_Models_CVPR_2026_paper.pdf}{Paper} / \href{https://arxiv.org/abs/2602.18993}{arXiv} / \href{https://github.com/jiwoogit/SeaCache}{Code} / \href{https://jiwoogit.github.io/SeaCache/}{Project}
+
+\item PDF-GS: Progressive Distractor Filtering for Robust 3D Gaussian Splatting \\
+IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings, 2026 \\
+Kangmin Seo, \underline{\textbf{MinKyu Lee}}, Tae-Young Kim, ByeongCheol Lee, JoonSeoung An, Jae-Pil Heo$^\dagger$ \\
+\href{https://arxiv.org/pdf/2604.12580}{Paper} / \href{https://arxiv.org/abs/2604.12580}{arXiv} / \href{https://github.com/kangrnin/PDF-GS}{Code} / \href{https://kangrnin.github.io/PDF-GS/}{Project}
+
+\item Improving Sparse-View 3DGS Generalization via Flat Minima Optimization \\
+European Conference on Computer Vision (ECCV), 2026 \\
+Kangmin Seo, Sangeek Hyun, \underline{\textbf{MinKyu Lee}}, Jae-Pil Heo$^\dagger$
+
+\item Diffusion Feature Field for Text-based 3D Editing with Gaussian Splatting \\
+Neural Information Processing Systems (NeurIPS), 2025 \\
+Eunseo Koh, Sangeek Hyun, \underline{\textbf{MinKyu Lee}}, Jiwoo Chung, Kangmin Seo, Jae-Pil Heo$^\dagger$ \\
+\href{https://openreview.net/forum?id=Kf9eNbp4wy}{OpenReview}
+
+\item Fine-Tuning Visual Autoregressive Models for Subject-Driven Generation \\
+IEEE/CVF International Conference on Computer Vision (ICCV), 2025 \\
+Jiwoo Chung, Sangeek Hyun, Hyunjun Kim, Eunseo Koh, \underline{\textbf{MinKyu Lee}}, Jae-Pil Heo$^\dagger$ \\
+Qualcomm Innovation Fellowship Korea 2025 Finalist \\
+\href{https://openaccess.thecvf.com/content/ICCV2025/html/Chung_Fine-Tuning_Visual_Autogressive_Models_for_Subject-Driven_Generation_ICCV_2025_paper.html}{Paper} / \href{https://arxiv.org/abs/2504.02612}{arXiv} / \href{https://github.com/jiwoogit/ARBooth}{Code} / \href{https://jiwoogit.github.io/ARBooth}{Project}
+
+\end{itemize}
+\end{rSection}
+
+
+\begin{rSection}{Under Review}
+\begin{itemize}[label=$\blacktriangleright$, leftmargin=0pt, itemindent=0pt, labelsep=0.5em, listparindent=0pt, topsep=2pt]
+\small
+\item Cross-scale Aligned Supervision for Training GANs \\
+Sangeek Hyun, \underline{\textbf{MinKyu Lee}}, Jae-Pil Heo$^\dagger$ \\
+\href{https://hse1032.github.io/CAT}{Project Page} / \href{https://arxiv.org/abs/2605.26449}{arXiv}
+\end{itemize}
+\end{rSection}
+
+\begin{rSection}{Projects}
+{\bf Accelerating Generalizable 3D Gaussian Splatting in Human Novel View Synthesis} \hfill {2024 - Curr.}
+\\
+{\small $\circ$ Supported by Electronics and Telecommunications Research Institute (ETRI)}
+\\
+{\small $\circ$ Keywords: 3D Reconstruction, Generalizable Gaussian Splatting, TensorRT}
+
+{\bf Detection of AI-based Fake Investigation and Tip Videos} \hfill {2021 - 2025}
+\\
+{\small $\circ$ Supported by Korean National Police Agency and Ministry of Science and ICT (\$2.2M total)}
+\\
+{\small $\circ$ Keywords: Deepfake Generation \& Detection, Video Forgery Detection, Video Editing, Video-to-Video Translation}
+\\
+{\small $\circ$ Awarded Outstanding Achievement in Social Problem-Solving R\&D by the Minister of Science and ICT}
+
+{\bf Efficient Magnetic Resonance Imaging (MRI) Restoration for Dementia Diagnosis} \hfill {2023}
+\\
+{\small $\circ$ Supported by IITP and Seoul National University Hospital (SNUH)}
+\\
+{\small $\circ$ Keywords: 3D Reconstruction, Lightweight Restoration Networks}
+
+{\bf Real-World Optical Recognition for Tabular Equations} \hfill {2021}
+\\
+{\small $\circ$ Supported by ITeX Solution}
+\\
+{\small $\circ$ Keywords: OCR, Table Structure Recognition, Formula OCR}
+\end{rSection}
+
+\begin{rSection}{Activities}
+{\bf Reviewer}
+\\
+{\small $\circ$ IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}
+\\
+{\small $\circ$ International Conference on Learning Representations (ICLR)}
+\\
+{\small $\circ$ International Conference on Machine Learning (ICML): (Silver Reviewer 2026)}
+\\
+{\small $\circ$ Neural Information Processing Systems (NeurIPS)}
+\\
+{\small $\circ$ European Conference on Computer Vision (ECCV)}
+
+
+{\bf Teaching Assistant of AI Intensive Course in Sungkyunkwan University}
+\\
+{\small $\circ$ LG Electronics \hfill 2024 $|$ 2022}
+\\
+{\small $\circ$ Samsung SDS \hfill 2022}
+\end{rSection}
+
+\begin{rSection}{Honors and Awards}
+{\bf [Project] Outstanding Achievement in Social Problem-Solving R\&D} \hfill {2024}
+\\
+{\small $\circ$ Awarded by the Minister of the Ministry of Science and ICT}
+\\
+{\small $\circ$ Related project: Detection of AI-based Fake Investigation and Tip Videos}
+
+{\bf Scholarship for outstanding Ph.D. students} \hfill {2024 $|$ 2023}
+\\
+{\small $\circ$ Supported by department of artificial intelligence, Sungkyunkwan University}
+
+{\bf Scholarship for outstanding M.S. students} \hfill {2022 $|$ 2021}
+\\
+{\small $\circ$ Supported by department of artificial intelligence, Sungkyunkwan University}
+
+
+{\bf [Project] Seleceted as Outstanding Team in AI Grand Challenge} \hfill {2021}
+\\
+{\small $\circ$ Held by Institute of Information \& Communications Technology Planning \& Evaluation (IITP)}
+\\
+{\small $\circ$ 5th AI Grand Challenge Phase 1}
+
+\end{rSection}
+
+\end{document}

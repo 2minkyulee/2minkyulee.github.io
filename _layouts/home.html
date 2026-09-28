@@ -49,7 +49,7 @@
 
             <tr>
               <td style="padding:20px;width:100%;vertical-align:middle">
-                <!-- Reordered: first list top-3 first-author papers (most recent first), then remaining papers by year desc -->
+                <!-- First-author papers (most recent first), followed by remaining publications by year -->
 
                 <tr>
                   <td style="padding:20px;width:100%;vertical-align:middle">
@@ -81,7 +81,7 @@
 
                 <tr>
                   <td style="padding:20px;width:100%;vertical-align:middle">
-                    <div class="pub-card pub-card-first">
+                    <div class="pub-card">
                       <div class="pub-media">
                         <img src="static/images/CVPR2025_Auto-Encoded.png" alt="CVPR 2025 Auto-Encoded thumbnail">
                       </div>
@@ -103,6 +103,32 @@
                         <a href="https://github.com/2minkyulee/AESOP-SR">Code</a>
                         <p class="paper-summary">
                           This paper proposes AESOP, a simple yet effective loss that replaces pixel-wise Lp loss with a distance in the autoencoder output space, enabling better reconstruction in perceptual super-resolution without sacrificing visual quality.
+                        </p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- Remaining (non-first-author) papers, sorted by year (desc) -->
+
+                <tr>
+                  <td style="padding:20px;width:100%;vertical-align:middle">
+                    <div class="pub-card">
+                      <div class="pub-media">
+                        <img src="static/images/UnderReview_WavNAF.png" alt="NeurIPS 2026 WavNAF thumbnail">
+                      </div>
+                      <div class="pub-body">
+                        <a href="https://openreview.net/forum?id=FKZtlVQcFo">
+                          <span class="papertitle">WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields</span>
+                        </a>
+                        <br>
+                        Taeho Kim, Hyunjun Kim, <span class="author-highlight">MinKyu Lee</span>, SuBeen Lee, Inkyu An&dagger;, Jae-Pil Heo&dagger;
+                        <br>
+                        <em>NeurIPS</em>, 2026
+                        <br>
+                        <a href="https://openreview.net/forum?id=FKZtlVQcFo">OpenReview</a>
+                        <p class="paper-summary">
+                          This paper proposes WavNAF, which derives acoustic parameter grids from NeRF-based scene geometry, uses FDTD-simulated pressure maps as wave-propagation priors, and learns a neural acoustic scaling module to efficiently reconstruct full-scale room impulse responses, improving room acoustics modeling over prior methods.
                         </p>
                       </div>
                     </div>
@@ -157,11 +183,9 @@
                   </td>
                 </tr>
 
-                <!-- Remaining (non-first-author) papers, sorted by year (desc) -->
-
                 <tr>
                   <td style="padding:20px;width:100%;vertical-align:middle">
-                    <div class="pub-card pub-card-first">
+                    <div class="pub-card">
                       <div class="pub-media">
                         <img src="https://hse1032.github.io/static/images/GAT.png" alt="ICML 2026 Scalable GANs thumbnail">
                       </div>
@@ -189,16 +213,16 @@
 
                 <tr>
                   <td style="padding:20px;width:100%;vertical-align:middle">
-                    <div class="pub-card pub-card-first">
+                    <div class="pub-card">
                       <div class="pub-media">
                         <img src="https://jiwoogit.github.io/assets/img/CVPR2026_seacache_thumbnail.gif" alt="CVPR 2026 SeaCache thumbnail">
                       </div>
                       <div class="pub-body">
                         <span class="papertitle">SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models</span>
                         <br>
-                        Jiwoo Chung, Sangeek Hyun, <span class="author-highlight">MinKyu Lee</span>, Byeongju Han, Geonho Cha, Dongyoon Wee, Youngjun Hong, Jae-Pil Heo&dagger;
+                        Jiwoo Chung, Sangeek Hyun, <span class="author-highlight">MinKyu Lee</span>, Byeongju Han, Geonho Cha, Dongyoon Wee, Youngjun Hong&dagger;, Jae-Pil Heo&dagger;
                         <br>
-                          CVPR, 2026 <span style="color:red;font-weight:bold;">(Oral & Best Paper Finalist (Top 0.1%))</span>
+                          <em>CVPR</em>, 2026 <span style="color:red;font-weight:bold;">(Oral &amp; Best Paper Finalist, Top 0.1%)</span>
                           <br>
                           <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Chung_SeaCache_Spectral-Evolution-Aware_Cache_for_Accelerating_Diffusion_Models_CVPR_2026_paper.pdf">Paper</a>
                           /
@@ -222,13 +246,13 @@
                         <img src="static/images/CVPR2026_PDF.png" alt="CVPR Findings 2026 PDF-GS thumbnail">
                       </div>
                       <div class="pub-body">
-                        <span class="papertitle">Progressive Distractor Filtering for Robust 3D Gaussian Splatting</span>
+                        <span class="papertitle">PDF-GS: Progressive Distractor Filtering for Robust 3D Gaussian Splatting</span>
                         <br>
                         Kangmin Seo, <span class="author-highlight">MinKyu Lee</span>, Tae-Young Kim, ByeongCheol Lee, JoonSeoung An, Jae-Pil Heo&dagger;
                         <br>
-                        CVPR Findings, 2026
+                        <em>CVPR Findings</em>, 2026
                         <br>
-                        <a href="https://arxiv.org/pdf/2604.12580.pdf">Paper</a> (PDF) / <a href="https://arxiv.org/abs/2604.12580">arXiv</a> / <a href="https://github.com/kangrnin/PDF-GS">Code</a>
+                        <a href="https://arxiv.org/pdf/2604.12580.pdf">Paper</a> (PDF) / <a href="https://arxiv.org/abs/2604.12580">arXiv</a> / <a href="https://github.com/kangrnin/PDF-GS">Code</a> / <a href="https://kangrnin.github.io/PDF-GS/">Project Page</a>
                         <p class="paper-summary">
                           A two-phase 3DGS framework: progressive filtering iteratively finds and masks view-inconsistent distractors via rendered-vs-train discrepancies, then a reconstruction phase restores fine details from the purified representation. PDF-GS show robust, distractor-free reconstructions with no inference-time overhead.
                         </p>
@@ -292,11 +316,6 @@
                     </div>
                   </td>
                 </tr>
-                    </p>
-                  </div>
-                </div>
-              </td>
-            </tr>
 
             <tr>
               <td style="padding:20px;width:100%;vertical-align:middle">
@@ -306,39 +325,22 @@
 
             <tr>
               <td style="padding:20px;width:100%;vertical-align:middle">
-                <div class="pub-card pub-card-first">
+                <div class="pub-card">
                   <div class="pub-media">
                     <img src="https://hse1032.github.io/static/images/CAT.jpg" alt="Under Review Cross-scale Aligned Supervision thumbnail">
                   </div>
                   <div class="pub-body">
-                    <a href="https://hse1032.github.io/">
+                    <a href="https://hse1032.github.io/CAT">
                       <span class="papertitle">Cross-scale Aligned Supervision for Training GANs</span>
                     </a>
                     <br>
-                    Sangeek Hyun, <span class="author-highlight">MinKyu Lee</span>, Jae-Pil Heo
+                    Sangeek Hyun, <span class="author-highlight">MinKyu Lee</span>, Jae-Pil Heo&dagger;
                     <br>
-                    <a href="https://hse1032.github.io/">Project Page</a>
-                    / arXiv
+                    <a href="https://hse1032.github.io/CAT">Project Page</a>
+                    /
+                    <a href="https://arxiv.org/abs/2605.26449">arXiv</a>
                     <p class="paper-summary">
                       Transformer GANs achieve FID 1.56 only after 60 training epochs on ImageNet-256 by using scale-wise adversarial feedback with generator-side consistency regularization.
-                    </p>
-                  </div>
-                </div>
-              </td>
-            </tr>
-
-            <tr>
-              <td style="padding:20px;width:100%;vertical-align:middle">
-                <div class="pub-card">
-                  <div class="pub-media">
-                    <img src="static/images/UnderReview_WavNAF.png" alt="Under Review WavNAF thumbnail">
-                  </div>
-                  <div class="pub-body">
-                    <span class="papertitle">WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields</span>
-                    <br>
-                    Taeho Kim, Hyunjun Kim, <span class="author-highlight">MinKyu Lee</span>, SuBeen Lee, Inkyu An, Jae-Pil Heo&dagger;
-                    <p class="paper-summary">
-                      This paper proposes WavNAF, which derives acoustic parameter grids from NeRF-based scene geometry, uses FDTD-simulated pressure maps as wave-propagation priors, and learns a neural acoustic scaling module to efficiently reconstruct full-scale room impulse responses, improving room acoustics modeling over prior methods.
                     </p>
                   </div>
                 </div>
